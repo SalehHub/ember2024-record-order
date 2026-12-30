@@ -1,0 +1,13 @@
+{
+  "method": "logistic",
+  "policy": "merged",
+  "seed": 17,
+  "n": 2002000,
+  "features": 1258,
+  "nonzero": 55555982,
+  "iterations": 4188,
+  "intercept": -0.6795634388106074,
+  "seconds": 538.712,
+  "sha_empty": "8d2b6343872b5dfb135329f9fe20c5c7be950a53314e0cdb64e460e63e9561e6",
+  "sha_merged": "c62ca346b4e7d9bce0cfceed60e937b6873cf8f15425969681ac22c2fe566c8e"
+}

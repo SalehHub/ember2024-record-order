@@ -1,0 +1,14 @@
+{
+  "method": "bit",
+  "policy": "random",
+  "seed": 43,
+  "n": 2002000,
+  "n1": 821908,
+  "score": [
+    0.46900159563695404,
+    0.5445073603038779
+  ],
+  "seconds": 0.02,
+  "sha_empty": "e00307f9f2a9a2f6067696d4396063fd9ece4aa70fdf8f19519bf01426881210",
+  "sha_merged": "cfb3f0c3eaef6888a7af8882a60819ca462e5f8a5513afc0081ea0c7c960f69b"
+}

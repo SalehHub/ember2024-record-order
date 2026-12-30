@@ -1,0 +1,49 @@
+{
+  "regular": {
+    "n": 3232000,
+    "distinct": 3231929,
+    "date_mismatches": 1239,
+    "first_min": 1695513610,
+    "first_max": 1734220777,
+    "bad_dates": 0,
+    "order_sha256": "929cbe7ac7c03a7be815fdcf3678abb30981f0fb4821af46f0775814a765c719",
+    "lines": 6464000,
+    "equal_lines_ignoring_whitespace": 857438,
+    "supported_occurrences": 2912000,
+    "supported_unique": 2911929,
+    "unique_available": 2374498,
+    "different_annotations": 2374562,
+    "class_inconsistent_pairs": 0,
+    "both_informative": 0,
+    "negative_control_any": 0
+  },
+  "challenge": {
+    "n": 6315,
+    "distinct": 6315,
+    "date_mismatches": 0,
+    "first_min": 1695514055,
+    "first_max": 1733959671,
+    "bad_dates": 0,
+    "order_sha256": "b390d0516989d0ed681cd300d1fa6419a28975c49e6bc83aac121ed0ee1b0077"
+  },
+  "regular_challenge_overlap": 0,
+  "time_split_overlap": 0,
+  "repeated_hashes": {
+    "n": 71,
+    "weeks": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63
+    ],
+    "last_analysis_disagrees": 12,
+    "benign": 71,
+    "within_test_only": true
+  }
+}

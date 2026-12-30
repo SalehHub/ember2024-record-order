@@ -1,0 +1,39 @@
+{
+  "tag": "refit-S-89",
+  "population": "refit",
+  "features": "S",
+  "seed": 89,
+  "rows_fit": 1643759,
+  "rows_later": 730739,
+  "columns": 2568,
+  "device": "mps",
+  "epochs": 10,
+  "batch": 4096,
+  "dropout": 0.2,
+  "hidden": [
+    512,
+    128
+  ],
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "train_seconds": 28.4,
+  "scoring_seconds": 1.043,
+  "train_loss": [
+    0.10878990814651053,
+    0.0712177136748757,
+    0.06073040417573379,
+    0.05454716806873757,
+    0.04984425655616182,
+    0.045941511765106684,
+    0.04312992069549125,
+    0.04091717140408053,
+    0.03879974716108018,
+    0.037654294782568494
+  ],
+  "torch": "2.16.0",
+  "model_sha256": "738e72dedd8871a2f894692b28be5615e02a9f93c8313ddfa083e0ee61ac8cd9",
+  "scores_sha256": "89bd0696c6421d6ea91aa1b1512b073302990d15aa2b9faa87e1f16b724e804a",
+  "moments_sha256": "84aa61a0205966a6aa1b10aa68a47b3e0ed2fe90f0cc7c64030e2a453a17130c"
+}

@@ -1,0 +1,72 @@
+{
+  "source": "joyce8/EMBER2024",
+  "revision": "3d23efef7c0f0b702c5024400cfff4c3744a3832",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "name": "APK_test.zip",
+      "size": 177491965,
+      "sha256": "caadda48f332dd2dae425c7e33d04aa66f28286431c9e4cfed23409fe06385cc"
+    },
+    {
+      "name": "APK_train.zip",
+      "size": 783638534,
+      "sha256": "aa9e0b026efd65d916fa3e9f81aaadcf5519e721311d2e7959226721a56d0041"
+    },
+    {
+      "name": "Dot_Net_test.zip",
+      "size": 220481493,
+      "sha256": "b74c4181dbd77565fce16ba47c8ab0f7c7044ae6d880d859ec2c27365dea6299"
+    },
+    {
+      "name": "Dot_Net_train.zip",
+      "size": 937108923,
+      "sha256": "b9f6e90ab75293a7ceb9339700586dd033a03d19766282755ee31dfa0836e625"
+    },
+    {
+      "name": "ELF_test.zip",
+      "size": 16763975,
+      "sha256": "c86fa72164d7ac5d47ac4798d27b65978402f39f8cad0b2186b01ba55d528bfe"
+    },
+    {
+      "name": "ELF_train.zip",
+      "size": 69249829,
+      "sha256": "dd22c65c1a4b6b1c0680717814c74c1569256cf4ef6e7629c1b2b94b8e11afe3"
+    },
+    {
+      "name": "PDF_test.zip",
+      "size": 28833740,
+      "sha256": "953742edb8bbe1f729f32b546c142f8600811a16652822473222e48fc9e826dc"
+    },
+    {
+      "name": "PDF_train.zip",
+      "size": 122602464,
+      "sha256": "83a52378e9e5ea2478832443ff449ecba85050bbda111df074b633f822c8a2de"
+    },
+    {
+      "name": "Win32_test.zip",
+      "size": 2593425203,
+      "sha256": "c05f6562dee3ace4195087be918eb00181e33bc31464c671fb5ba00c9dd5dfdb"
+    },
+    {
+      "name": "Win32_train.zip",
+      "size": 12321281336,
+      "sha256": "6cf9dea847960115f65d405d38b6b09d38c87225c8288dafedf00fed2512b1d4"
+    },
+    {
+      "name": "Win64_test.zip",
+      "size": 1176459716,
+      "sha256": "52a5a05c1bfa5bb021bb8b44c2e0afcf8983dfa1c6c0a9d76db393e5c682ce10"
+    },
+    {
+      "name": "Win64_train.zip",
+      "size": 5853142901,
+      "sha256": "7b050100ce7bd87149bbfca442de3e02d4bf97d51251566caec2581eebe799fd"
+    },
+    {
+      "name": "challenge.zip",
+      "size": 32144161,
+      "sha256": "dd215997b10596e4397d2b305d54afe9678e91e3051918262f0172b36e40baf1"
+    }
+  ]
+}

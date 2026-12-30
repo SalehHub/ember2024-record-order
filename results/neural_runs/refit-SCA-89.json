@@ -1,0 +1,39 @@
+{
+  "tag": "refit-SCA-89",
+  "population": "refit",
+  "features": "SCA",
+  "seed": 89,
+  "rows_fit": 1643759,
+  "rows_later": 730739,
+  "columns": 3829,
+  "device": "mps",
+  "epochs": 10,
+  "batch": 4096,
+  "dropout": 0.2,
+  "hidden": [
+    512,
+    128
+  ],
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "train_seconds": 52.215,
+  "scoring_seconds": 1.896,
+  "train_loss": [
+    0.10214019170389334,
+    0.06517915358182069,
+    0.055197354622849214,
+    0.049040648788843136,
+    0.044901750347830796,
+    0.04154570883718355,
+    0.03864905169340518,
+    0.03672101091917976,
+    0.035003617755857155,
+    0.033535831115601496
+  ],
+  "torch": "2.16.0",
+  "model_sha256": "ff9b5b73357d0ee5804584de6810763b467edd928071bb9725e3e8c06147e2d3",
+  "scores_sha256": "375d6d4d89f87452a3e9dd11f546b3a5a58654b2fd516edb452139c8ae7a97bb",
+  "moments_sha256": "84aa61a0205966a6aa1b10aa68a47b3e0ed2fe90f0cc7c64030e2a453a17130c"
+}

@@ -1,0 +1,37 @@
+{
+  "weeks": 12,
+  "file_types": [
+    "Win32",
+    "Win64"
+  ],
+  "benign": {
+    "distinct": 239987,
+    "first": {
+      "caps": 161451,
+      "ttps": 142207,
+      "mbc": 146053,
+      "any": 161872
+    },
+    "last": {
+      "caps": 0,
+      "ttps": 0,
+      "mbc": 0,
+      "any": 0
+    }
+  },
+  "malicious": {
+    "distinct": 240000,
+    "first": {
+      "caps": 0,
+      "ttps": 0,
+      "mbc": 0,
+      "any": 0
+    },
+    "last": {
+      "caps": 210851,
+      "ttps": 199415,
+      "mbc": 204621,
+      "any": 211225
+    }
+  }
+}

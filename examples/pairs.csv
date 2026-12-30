@@ -1,0 +1,13 @@
+batch,id,label,present
+ordered,a,0,1
+ordered,b,1,0
+ordered,a,0,0
+ordered,b,1,1
+mixed,a,0,1
+mixed,a,0,0
+mixed,b,1,0
+mixed,b,1,1
+mixed,c,0,0
+mixed,c,0,1
+mixed,d,1,1
+mixed,d,1,0

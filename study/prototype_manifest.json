@@ -1,0 +1,16 @@
+{
+  "source": "erpiyushkr/prov-hunt-malware-agent",
+  "revision": "6ad5c87fe21220e82c6dfdf2ce5f45708eb34590",
+  "files": [
+    {
+      "name": "data/lgbm_baseline.txt",
+      "size": 1393223,
+      "sha256": "65eac7e05376c28b0abea6d42f6111517fdeb612ac7b4e3d7e2b4ac027963438"
+    },
+    {
+      "name": "src/evidence/typing_rules.py",
+      "size": 9454,
+      "sha256": "5be4b8c9b7e1595138f70bd75ea0e78b134d67b28b1d069353aa644f8dd0cc8f"
+    }
+  ]
+}

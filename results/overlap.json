@@ -1,0 +1,23 @@
+{
+  "test": 545929,
+  "repeated_from_fit": 7,
+  "repeated_from_calibration": 2,
+  "repeated_from_either": 9,
+  "within_test_later": 3,
+  "test_duplicate_groups_mixed_labels": 0,
+  "no_prior_and_first_test": 545917,
+  "distinct_prior": 2365957,
+  "distinct_test": 545926,
+  "prior_name": {
+    "malware": 234148,
+    "names": 3442
+  },
+  "new_name": {
+    "malware": 1082,
+    "names": 396
+  },
+  "no_name": {
+    "malware": 37770,
+    "names": 0
+  }
+}

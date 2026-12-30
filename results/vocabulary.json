@@ -1,0 +1,27 @@
+{
+  "fit": {
+    "tokens": 55555982,
+    "unseen": 0,
+    "empty_seen": 0
+  },
+  "cal": {
+    "tokens": 10700068,
+    "unseen": 30,
+    "empty_seen": 0
+  },
+  "test": {
+    "tokens": 14611640,
+    "unseen": 46,
+    "empty_seen": 0
+  },
+  "challenge": {
+    "tokens": 27064,
+    "unseen": 0,
+    "empty_seen": 0
+  },
+  "vocabulary": {
+    "caps": 910,
+    "ttps": 138,
+    "mbc": 210
+  }
+}

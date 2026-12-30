@@ -1,0 +1,39 @@
+{
+  "tag": "full-SC-17",
+  "population": "full",
+  "features": "SC",
+  "seed": 17,
+  "rows_fit": 2002000,
+  "rows_later": 909929,
+  "columns": 2571,
+  "device": "mps",
+  "epochs": 10,
+  "batch": 4096,
+  "dropout": 0.2,
+  "hidden": [
+    512,
+    128
+  ],
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "train_seconds": 34.826,
+  "scoring_seconds": 1.296,
+  "train_loss": [
+    0.10446412962037963,
+    0.06933308878621379,
+    0.059154115415834166,
+    0.0530509451486014,
+    0.04879667207792208,
+    0.04534403096903097,
+    0.04244917972652348,
+    0.040336074082167835,
+    0.03835476632742258,
+    0.03670420985264735
+  ],
+  "torch": "2.16.0",
+  "model_sha256": "10242fb8b76c632c06f1e3757e4731aa6f8a873c77bd5e143260820c3fa7d175",
+  "scores_sha256": "b96f3b927c0b6de12b6cb70b17ef81194dce886a5e419a4b41c43f576ba7d458",
+  "moments_sha256": "363994a05999ba82326b7612a0a7161bbcc1ca396a3f8edb3b372a268c719196"
+}

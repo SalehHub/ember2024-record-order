@@ -1,0 +1,16 @@
+{
+  "source": "FutureComputing4AI/EMBER2024",
+  "revision": "0ef753e81d98bf209f71b03cd331dfc190b5b54d",
+  "files": [
+    {
+      "name": "features.py",
+      "size": 43142,
+      "sha256": "58a085e9ad307aa2c52e165985ff80db8fd5b763891c0cba2d1758a4825f7273"
+    },
+    {
+      "name": "pefile_warnings.txt",
+      "size": 4521,
+      "sha256": "a23a9d0a7a938b19390a75fe0eb024dbc9bad7a134bb1511a2913f365a52e5fb"
+    }
+  ]
+}

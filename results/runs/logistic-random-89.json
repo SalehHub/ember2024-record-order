@@ -1,0 +1,13 @@
+{
+  "method": "logistic",
+  "policy": "random",
+  "seed": 89,
+  "n": 2002000,
+  "features": 1258,
+  "nonzero": 27820044,
+  "iterations": 3180,
+  "intercept": -0.1267813157330893,
+  "seconds": 257.158,
+  "sha_empty": "55a448f3710ef05c1aeeacb8206917396d437c4fc3fb3c4de7af24efe1bbe18a",
+  "sha_merged": "e1df84a152234fced663995283e7ea7220167051fafa1b1b9f1927174c134481"
+}

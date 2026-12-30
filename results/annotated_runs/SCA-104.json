@@ -1,0 +1,43 @@
+{
+  "tag": "SCA-104",
+  "rows_fit": 1643759,
+  "rows_later": 730739,
+  "columns": 3829,
+  "categorical_zero_based": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    701,
+    702
+  ],
+  "train_seconds": 235.74,
+  "model_sha256": "6f324c3e473d3072afc3dcd09acdf10124af3ac96adec0894a31304d39bde4eb",
+  "scores_sha256": "ccf321629156de9cd96f0a204751ac0dba4d127de816287779643c869d9bace0",
+  "rounds": 300,
+  "params": {
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "boosting_type": "gbdt",
+    "learning_rate": 0.08,
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_data_in_leaf": 100,
+    "lambda_l2": 1.0,
+    "lambda_l1": 0,
+    "feature_fraction": 0.85,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 1,
+    "max_bin": 63,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "data_random_seed": 101,
+    "num_threads": 10,
+    "seed": 104,
+    "feature_fraction_seed": 104,
+    "bagging_seed": 104
+  },
+  "lightgbm": "4.7.0"
+}

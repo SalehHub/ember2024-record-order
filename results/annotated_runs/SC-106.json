@@ -1,0 +1,43 @@
+{
+  "tag": "SC-106",
+  "rows_fit": 1643759,
+  "rows_later": 730739,
+  "columns": 2571,
+  "categorical_zero_based": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    701,
+    702
+  ],
+  "train_seconds": 224.331,
+  "model_sha256": "081a0136c3752036b127d4f91066cab7b8ad09c91e95c00a7294ff3ec4c7b41e",
+  "scores_sha256": "7e23dc4c03d11f2705e72d3d0e1020a90419c3ba53669674758d935370058404",
+  "rounds": 300,
+  "params": {
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "boosting_type": "gbdt",
+    "learning_rate": 0.08,
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_data_in_leaf": 100,
+    "lambda_l2": 1.0,
+    "lambda_l1": 0,
+    "feature_fraction": 0.85,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 1,
+    "max_bin": 63,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "data_random_seed": 101,
+    "num_threads": 10,
+    "seed": 106,
+    "feature_fraction_seed": 106,
+    "bagging_seed": 106
+  },
+  "lightgbm": "4.7.0"
+}

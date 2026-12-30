@@ -1,0 +1,14 @@
+{
+  "method": "bit",
+  "policy": "merged",
+  "seed": 17,
+  "n": 2002000,
+  "n1": 1643759,
+  "score": [
+    0.2950338039649176,
+    0.5446704506740644
+  ],
+  "seconds": 0.022,
+  "sha_empty": "d53114df3da1680e9c5dcbb536150c96e67f3b2858441adf07fd73cea2461444",
+  "sha_merged": "b2c04a7fdc8d8266556cee5b6fffec26601c69e172647fb5decf8dc221a80615"
+}

@@ -1,0 +1,39 @@
+{
+  "tag": "full-SCA-17",
+  "population": "full",
+  "features": "SCA",
+  "seed": 17,
+  "rows_fit": 2002000,
+  "rows_later": 909929,
+  "columns": 3829,
+  "device": "mps",
+  "epochs": 10,
+  "batch": 4096,
+  "dropout": 0.2,
+  "hidden": [
+    512,
+    128
+  ],
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "train_seconds": 63.591,
+  "scoring_seconds": 2.319,
+  "train_loss": [
+    0.10017031406093906,
+    0.06501045438936064,
+    0.05553244411838162,
+    0.0495196951486014,
+    0.04502628231143856,
+    0.041626740447052946,
+    0.039106577016733264,
+    0.03691263424075924,
+    0.03499550059315684,
+    0.03368318790584415
+  ],
+  "torch": "2.16.0",
+  "model_sha256": "39209424109adf6a41385980c9ebf6a96ef92daa5bac05276c73dd0ffe8e11d6",
+  "scores_sha256": "b9136c7c550b9309d803c1a990ec2f7ee5f89a74398b31e3c819785d233301c9",
+  "moments_sha256": "363994a05999ba82326b7612a0a7161bbcc1ca396a3f8edb3b372a268c719196"
+}

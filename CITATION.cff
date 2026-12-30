@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original EMBER2024 data if you use them."
+type: software
+title: "Auditing duplicate selection in EMBER2024"
+authors:
+  - family-names: Alzahrani
+    given-names: Saleh
+    affiliation: King Khalid University
+repository-code: "https://github.com/SalehHub/ember2024-record-order"
+license: MIT
+keywords:
+  - malware detection
+  - data leakage
+  - duplicate records
+  - EMBER2024
+abstract: >-
+  A Python audit for paired records, and the experiments and results behind the
+  study of label leakage from duplicate selection in EMBER2024.

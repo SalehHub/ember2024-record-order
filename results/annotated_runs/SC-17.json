@@ -1,0 +1,43 @@
+{
+  "tag": "SC-17",
+  "rows_fit": 1643759,
+  "rows_later": 730739,
+  "columns": 2571,
+  "categorical_zero_based": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    701,
+    702
+  ],
+  "train_seconds": 199.844,
+  "model_sha256": "d75c75d3e7fc14cfb34ee86210f71833b907ca7b92c415c70644c0477b75a453",
+  "scores_sha256": "c3ff5ddeb7d08b8fab3111e2b12e781105db2f0e17c6b65f0334330fa5eb407e",
+  "rounds": 300,
+  "params": {
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "boosting_type": "gbdt",
+    "learning_rate": 0.08,
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_data_in_leaf": 100,
+    "lambda_l2": 1.0,
+    "lambda_l1": 0,
+    "feature_fraction": 0.85,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 1,
+    "max_bin": 63,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "data_random_seed": 101,
+    "num_threads": 10,
+    "seed": 17,
+    "feature_fraction_seed": 17,
+    "bagging_seed": 17
+  },
+  "lightgbm": "4.7.0"
+}

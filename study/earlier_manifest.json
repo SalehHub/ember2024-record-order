@@ -1,0 +1,71 @@
+{
+  "source": "joyce8/EMBER2024",
+  "revision": "9cce319e0a152cd8dfc276b6dea24f7c831df86a",
+  "files": [
+    {
+      "name": "APK_test.zip",
+      "size": 81122668,
+      "sha256": "058d255e80f8390ce2b87c43a918f2ca9fdd2a114cc2162df54b9d002af1998d"
+    },
+    {
+      "name": "APK_train.zip",
+      "size": 357950829,
+      "sha256": "95f222aae5c2f68216952e12f837367bdb4e7fc206e4ddd9319d45b14e031960"
+    },
+    {
+      "name": "Dot_Net_test.zip",
+      "size": 85518369,
+      "sha256": "bc31b48cc9f4317e56620fed2f1084384292a8b50603066a88ab532cbf9f19ff"
+    },
+    {
+      "name": "Dot_Net_train.zip",
+      "size": 368639403,
+      "sha256": "ed9d17040135da955bd5667075eb4b499a5ab97e74d7e763dd11d6879b6d8fcf"
+    },
+    {
+      "name": "ELF_test.zip",
+      "size": 7350991,
+      "sha256": "f7449414e4993df34604b4efb64ae92c6844daafd607cb5002fb98e612bed002"
+    },
+    {
+      "name": "ELF_train.zip",
+      "size": 30514963,
+      "sha256": "3385e7c5089f04c46d42ecac8361c6d5141d4b76ba8343c06282430b21e2b06f"
+    },
+    {
+      "name": "PDF_test.zip",
+      "size": 13225216,
+      "sha256": "8667c85dfff1986a858839ffe3dc41b4cf0e9651c29302e00fdeab9c9cf655d0"
+    },
+    {
+      "name": "PDF_train.zip",
+      "size": 56115817,
+      "sha256": "14decb6bb1a7bd037cad92082205ecbda5514a3295786974d330a91ca869b60e"
+    },
+    {
+      "name": "Win32_test.zip",
+      "size": 1100969426,
+      "sha256": "3ff3b81c0a2427e68ad5349fa8e3a6151fa99a2c7404a62774301211d6a724a8"
+    },
+    {
+      "name": "Win32_train.zip",
+      "size": 5252835952,
+      "sha256": "9be451a9cf77ace2d3c6afd332d77da884fb17fc66e5cf6db36254051d1e75c5"
+    },
+    {
+      "name": "Win64_test.zip",
+      "size": 516091625,
+      "sha256": "ba5e5df3a01f232fefeec3aca156781b07a9fabcc6d5627ce75cf9fa61e0f9e4"
+    },
+    {
+      "name": "Win64_train.zip",
+      "size": 2592795813,
+      "sha256": "0cccc711b77bbe6c676fbc23f1b11f5bd970136362d4914333b4e6c0da29c8dd"
+    },
+    {
+      "name": "challenge.zip",
+      "size": 23383940,
+      "sha256": "2e09904fbc4541236681e3ca767ea362441d0d0f7541e9cc637b5c960e22bd11"
+    }
+  ]
+}

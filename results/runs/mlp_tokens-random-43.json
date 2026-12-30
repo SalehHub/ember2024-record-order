@@ -1,0 +1,37 @@
+{
+  "method": "mlp_tokens",
+  "policy": "random",
+  "seed": 43,
+  "n": 2002000,
+  "features": 3826,
+  "device": "mps",
+  "epochs": 10,
+  "batch": 4096,
+  "dropout": 0.2,
+  "hidden": [
+    512,
+    128
+  ],
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "loss": "BCEWithLogitsLoss",
+  "train_seconds": 104.211,
+  "scoring_seconds": 6.97,
+  "train_loss": [
+    0.10503467626123876,
+    0.06885286588411589,
+    0.05899704202047952,
+    0.05241811703921079,
+    0.048023347746003996,
+    0.04439447661713287,
+    0.04177246581543457,
+    0.03944253793081918,
+    0.03744205403971029,
+    0.03592820460789211
+  ],
+  "torch": "2.16.0",
+  "model_sha256": "f638e28e3a9837d3fa5ec2e1e6d66195c5fcefa421d03ab1efd1a3b41a732da2",
+  "sha_empty": "1e9eb3bf8e647d54c5ae6b7bdbf0eec2affb5b70e35af04194999be330e70c79",
+  "sha_merged": "9393ee1a106428aba4c19d919d98a32ec92942bc760e1914a0b754ad1b14588c"
+}
