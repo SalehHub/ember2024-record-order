@@ -41,6 +41,10 @@ py -3.12 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
+If PowerShell says that running scripts is disabled, allow them for this window with
+`Set-ExecutionPolicy -Scope Process RemoteSigned`. Answer `Y` if it asks, and run the
+last two lines again.
+
 In a hurry? Steps 1 and 2 below use only the Python standard library, so you can run
 them without installing the requirements.
 
